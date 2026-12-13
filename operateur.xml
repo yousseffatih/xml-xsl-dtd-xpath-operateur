@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE operateur SYSTEM "operateur.dtd">
+<operateur>
+    <client code="c1" nom="Youssef">
+        <abonnement numero="116" dateAb="2012-05-12" type="FO">
+            <facture num="2332" dateFact="2012-06-12" montant="249.00" regle="OUI"/>
+            <facture num="2332" dateFact="2012-07-12" montant="249.00" regle="OUI"/>
+            <facture num="2332" dateFact="2012-08-12" montant="249.00" regle="OUI"/>
+        </abonnement>
+        <abonnement numero="115" dateAb="2012-05-12" type="GSM">
+            <facture num="2332" dateFact="2012-06-12" montant="50.00" regle="OUI"/>
+            <facture num="2332" dateFact="2012-07-12" montant="50.00" regle="OUI"/>
+            <facture num="2332" dateFact="2012-08-12" montant="50.00" regle="NON"/>
+        </abonnement>
+        <addresse>Ain Chok, Casablanca</addresse>
+    </client>
+    <client code="c2" nom="Noura">
+        <abonnement numero="114" dateAb="2012-05-18" type="FO">
+            <facture num="2332" dateFact="2012-06-16" montant="500.00" regle="OUI"/>
+            <facture num="2332" dateFact="2012-07-16" montant="500.00" regle="OUI"/>
+            <facture num="2332" dateFact="2012-08-19" montant="500.00" regle="NON"/>
+        </abonnement>
+        <abonnement numero="111" dateAb="2012-05-14" type="GSM">
+            <facture num="2332" dateFact="2012-06-14" montant="100.00" regle="OUI"/>
+            <facture num="2332" dateFact="2012-07-14" montant="100.00" regle="OUI"/>
+            <facture num="2332" dateFact="2012-08-14" montant="100.00" regle="OUI"/>
+        </abonnement>
+    </client>
+    <client code="c3" nom="Oussama">
+        <abonnement numero="112" dateAb="2012-05-12" type="FO">
+            <facture num="2332" dateFact="2012-06-12" montant="249.00" regle="OUI"/>
+            <facture num="2332" dateFact="2012-07-12" montant="249.00" regle="OUI"/>
+            <facture num="2332" dateFact="2012-08-12" montant="249.00" regle="OUI"/>
+        </abonnement>
+        <abonnement numero="113" dateAb="2012-05-12" type="GSM">
+            <facture num="2332" dateFact="2012-06-12" montant="100.00" regle="OUI"/>
+            <facture num="2332" dateFact="2012-07-12" montant="100.00" regle="OUI"/>
+            <facture num="2332" dateFact="2012-08-12" montant="100.00" regle="OUI"/>
+        </abonnement>
+    </client>
+</operateur>

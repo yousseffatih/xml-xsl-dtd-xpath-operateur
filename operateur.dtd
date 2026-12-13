@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!ELEMENT operateur (client+) >
+<!ELEMENT client (abonnement+, addresse?) >
+<!ELEMENT abonnement (facture+) >
+<!ELEMENT facture EMPTY >
+<!ELEMENT addresse (#PCDATA) >
+
+<!ATTLIST client 
+                code ID #REQUIRED 
+                nom CDATA #REQUIRED>
+                
+<!ATTLIST abonnement 
+                numero NMTOKEN #REQUIRED 
+                dateAb CDATA #REQUIRED
+                type (FIXE|GSM|FO) 'FIXE'>
+<!ATTLIST facture 
+                num NMTOKEN #REQUIRED 
+                dateFact CDATA #REQUIRED
+                montant CDATA #REQUIRED
+                regle (OUI|NON) 'NON'>                
+               
