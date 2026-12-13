@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<meteo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="meteo.xsd">
+    <mesure date="2025-11-11">
+        <ville nom="Casablanca" tempeurature="21"/>
+        <ville nom="Mohemadia" tempeurature="25"/>
+        <ville nom="Rabat" tempeurature="23"/>
+        <ville nom="Tanger" tempeurature="19"/>
+        <ville nom="Marrakech" tempeurature="29"/>
+        <ville nom="El jadidia" tempeurature="22"/>
+        <ville nom="Laayoun" tempeurature="32"/>
+        <ville nom="Ourzazat" tempeurature="24"/>
+        <ville nom="Dakhla" tempeurature="31"/>
+        <ville nom="Oujda" tempeurature="30"/>
+    </mesure>
+    <mesure date="2025-11-12">
+        <ville nom="Casablanca" tempeurature="20"/>
+        <ville nom="Mohemadia" tempeurature="24"/>
+        <ville nom="Rabat" tempeurature="22"/>
+        <ville nom="Tanger" tempeurature="18"/>
+        <ville nom="Marrakech" tempeurature="28"/>
+        <ville nom="El jadidia" tempeurature="21"/>
+        <ville nom="Laayoun" tempeurature="31"/>
+        <ville nom="Ourzazat" tempeurature="23"/>
+        <ville nom="Dakhla" tempeurature="30"/>
+        <ville nom="Oujda" tempeurature="29"/>
+    </mesure>
+    <mesure date="2025-11-13">
+        <ville nom="Casablanca" tempeurature="22"/>
+        <ville nom="Mohemadia" tempeurature="26"/>
+        <ville nom="Rabat" tempeurature="24"/>
+        <ville nom="Tanger" tempeurature="20"/>
+        <ville nom="Marrakech" tempeurature="30"/>
+        <ville nom="El jadidia" tempeurature="23"/>
+        <ville nom="Laayoun" tempeurature="33"/>
+        <ville nom="Ourzazat" tempeurature="25"/>
+        <ville nom="Dakhla" tempeurature="32"/>
+        <ville nom="Oujda" tempeurature="31"/>
+    </mesure>
+</meteo>
